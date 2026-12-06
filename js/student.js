@@ -285,7 +285,7 @@
       U.h('button', { class: 'btn teacher-door', type: 'button', onclick: openTeacherModal },
         U.h('span', { class: 'teacher-door-icon', html: U.icon('teacher') }),
         U.h('span', {}, '교사 로그인'),
-        U.h('small', {}, '비밀번호만 입력')
+        U.h('small', {}, '체험 비밀번호 1234')
       )
     );
     wrap.appendChild(hero);
@@ -387,7 +387,7 @@
       U.h('h2', {}, '교사 로그인'),
       U.h('p', { class: 'muted' }, '학생 화면과 다른 관제실로 들어갑니다. 비밀번호만 입력하세요.'),
       input,
-      U.h('p', { class: 'hint' }, '처음 비밀번호는 1234입니다. 관제실에서 바꿀 수 있어요. [임시값]')
+      U.h('p', { class: 'hint' }, '체험 비밀번호는 1234입니다. 공개 체험용 앱이므로 실제 개인정보나 민감한 자료를 입력하지 마세요.')
     );
     var go = U.h('button', { class: 'btn primary wide', type: 'button' }, '관제실 열기');
     function submit() {
@@ -397,7 +397,7 @@
     go.addEventListener('click', submit);
     input.addEventListener('keydown', function (e) { if (e.key === 'Enter') submit(); });
     body.appendChild(go);
-    body.appendChild(U.h('p', { class: 'muted small' }, '관제실에서 모둠 이름, 학생 명단, 초기화, 차수 넘기기를 할 수 있어요.'));
+    body.appendChild(      U.h('p', { class: 'muted small' }, '체험 비밀번호: 1234 · 관제실에서 바꿀 수 있어요.'));
     var m = U.modal(body);
     setTimeout(function () { input.focus(); }, 30);
   }
